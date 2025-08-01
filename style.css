@@ -1,0 +1,29 @@
+.game{
+    width: 255px;
+    text-align: center ;
+    font-family: 'Times New Roman', Times, serif;
+    color: black;
+    margin: auto;
+    font-weight: bold;
+}
+.title{
+    background-color: cornflowerblue;
+    padding: 5px 0;
+    margin: 5px 0;
+    font-size: 20px;
+}
+span{
+    color: burlywood;
+}
+.square{
+    width: 80px;
+    height: 80px;
+    background-color: cornflowerblue;
+    float: left;
+    margin: 2px;
+    font-size: 50px;
+}
+.square:hover{
+    background-color: #eee;
+    cursor: pointer;
+}
